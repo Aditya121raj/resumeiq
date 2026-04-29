@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+scikit-learn
+nltk
+google-generativeai
+plotly
+fpdf2
+python-dotenv
+PyPDF2
