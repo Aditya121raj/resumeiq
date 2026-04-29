@@ -43,7 +43,7 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ResumeIQ.git
+git clone https://github.com/Aditya121raj/ResumeIQ.git
 cd ResumeIQ
 ```
 
@@ -121,7 +121,6 @@ ResumeIQ/
 ├── app.py                    # Main Streamlit application
 ├── gemini_helper.py          # Google Gemini AI integration
 ├── train_model.py            # ML model training script
-├── pdf_generator.py          # PDF report generator
 │
 ├── knn_model.pkl             # Trained KNN classifier
 ├── tfidf_vectorizer.pkl      # Fitted TF-IDF vectorizer
@@ -145,7 +144,7 @@ Resume Upload (PDF/TXT)
         ↓
   KNN Classification → Predicted Job Category
         ↓
-  Google Gemini AI (4 parallel analyses)
+  Google Gemini AI (Unified analysis)
   ├── Career Insights & Feedback
   ├── Skills Extraction → Radar Chart
   ├── ATS Score vs Job Description
@@ -167,7 +166,6 @@ numpy
 PyPDF2
 plotly
 python-dotenv
-reportlab
 ```
 
 ---
@@ -193,5 +191,5 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 ---
 
 <div align="center">
-Made with ❤️ using Python, Streamlit & Google Gemini AI
+Made with ❤️ by <b>Aditya Raj</b> (adiraj1603@gmail.com)
 </div>
